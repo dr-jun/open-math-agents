@@ -1,0 +1,12 @@
+{
+  "initial_step": 7000,
+  "new_cg_iterations": 1501,
+  "initial_energy_kJ_per_mol": -174456.63107673198,
+  "initial_max_force_kJ_per_mol_nm": 29.518378663737582,
+  "final": {
+    "step": 1501,
+    "energy": -174511.29716237527,
+    "maximum_atom_force": 22.28312741413944,
+    "diameter_nm": 8.374840851696195
+  }
+}
