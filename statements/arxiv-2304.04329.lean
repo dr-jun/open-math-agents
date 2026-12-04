@@ -54,6 +54,7 @@ def spaceTime {N : ℕ} (Ω : Set (E (N + 1))) (T : ℝ) : Set (E (N + 1) × ℝ
 /-- Nonnegative initial density with finite Boltzmann entropy `f ln f ∈ L¹(Ω)` (hypothesis (H2)). -/
 def HasFiniteEntropy {N : ℕ} (Ω : Set (E (N + 1))) (f : E (N + 1) → ℝ) : Prop :=
   (∀ x ∈ Ω, 0 ≤ f x) ∧
+  IntegrableOn f Ω volume ∧
   IntegrableOn (fun x => f x * Real.log (f x)) Ω volume
 
 /-- Uniform-in-time entropy bound `u ln u ∈ L^∞(0, T; L¹(Ω))` (condition (D1)). -/
