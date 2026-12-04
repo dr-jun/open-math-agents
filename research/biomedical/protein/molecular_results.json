@@ -1,0 +1,81 @@
+{
+  "1UBQ": {
+    "atoms": 1231,
+    "residues": 76,
+    "hydrogen": 629,
+    "initial": -2840.298550946711,
+    "after_one": -3081.033343692026,
+    "drop": 240.73479274531473,
+    "armijo_half": 127.33755370383679,
+    "initial_fmax": 90719.04980611362,
+    "alpha": 1.1023043144049877e-08,
+    "initial_min_distance": 0.09895453501482394,
+    "initial_diameter": 4.491747321477467,
+    "max_increment": 0.0009999999999995186,
+    "max_plane_relative_bound": 0.010497316874008377,
+    "cg_step": 9681,
+    "cg_energy": -16164.9650607394,
+    "cg_fmax": 0.974883862068833,
+    "final_diameter": 4.0825408705498285,
+    "openmm_energy": [
+      -2840.3015040212554,
+      -3081.0362921726796,
+      -16164.967961152892
+    ],
+    "openmm_final_fmax": 2.1634707704769505,
+    "directional_relative_error": 1.9354598560165365e-08,
+    "rb_terms": 2567,
+    "different_terms": [
+      {
+        "atom_numbers": [
+          1086,
+          1088,
+          1092,
+          1093
+        ],
+        "imported": [
+          11.7152,
+          0.0,
+          -11.7152,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "native": [
+          13.3888,
+          0.0,
+          -13.3888,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "shared_parameter_energies": [
+      -2840.298548722991,
+      -3081.0333414451065,
+      -16164.965059313508
+    ],
+    "aligned_final_fmax": 0.9748838740877257,
+    "max_force_difference": 9.902262098147248e-05
+  },
+  "3ENL": {
+    "atoms": 13164,
+    "residues": 872,
+    "hydrogen": 6586,
+    "initial": 81006.98401117395,
+    "after_one": 62236.11428825819,
+    "drop": 18770.869722915755,
+    "armijo_half": 10452.765518046173,
+    "initial_fmax": 5213529.493346924,
+    "alpha": 1.918086396703265e-10,
+    "initial_min_distance": 0.09544108130150189,
+    "initial_diameter": 8.660202364841135,
+    "max_increment": 0.0010000000000005727,
+    "max_plane_relative_bound": 0.02314141240662088,
+    "cg_step": 501,
+    "cg_energy": -167156.877642703,
+    "cg_fmax": 1969.43054840812,
+    "final_diameter": 8.524055219445335
+  }
+}
