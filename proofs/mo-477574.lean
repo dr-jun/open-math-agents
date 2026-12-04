@@ -1,6 +1,86 @@
 import OMAStatements.S_mo_477574
 
-open OMA.S_mo_477574 MeasureTheory Set
+/-! A fair choice between two perfect matchings. The official theorem concerns a graph on four vertices. -/
+namespace CellGraphProof
+open OMA.S_mo_477574 MeasureTheory ProbabilityTheory
+open scoped ENNReal
+
+private def partner (b : Bool) : Fin 4 → Fin 4 :=
+  if b then ![1,0,3,2] else ![2,3,0,1]
+
+private lemma partner_twice (b : Bool) (i : Fin 4) : partner b (partner b i) = i := by
+  cases b <;> fin_cases i <;> decide
+
+private def matching (b : Bool) : SimpleGraph (Fin 4) where
+  Adj i j := partner b i = j
+  symm := ⟨by intro i j h; change partner b i = j at h; subst j; exact partner_twice b i⟩
+  loopless := ⟨by intro i; cases b <;> fin_cases i <;> decide⟩
+
+private lemma matching_degree (b : Bool) (v : Fin 4) : graphDegree (matching b) v = 1 := by
+  have hs : (matching b).neighborSet v = {partner b v} := by
+    ext i
+    exact eq_comm
+  simp [graphDegree, hs]
+
+private lemma poisson_gap : poissonMeasure 1 {1} + (1 / 2 : ℝ≥0∞) < 1 := by
+  have he : Real.exp (-1) < 1/2 := by
+    rw [Real.exp_neg]
+    simpa [one_div] using (inv_lt_inv₀ (Real.exp_pos 1) (by norm_num : (0 : ℝ) < 2)).2 Real.exp_one_gt_two
+  rw [poissonMeasure_singleton]
+  norm_num only [NNReal.coe_one, pow_one, Nat.factorial_one, Nat.cast_one, mul_one, div_one]
+  have h := (ENNReal.ofReal_lt_ofReal_iff (by positivity : (0 : ℝ) < 1)).mpr
+    (show Real.exp (-1) + 1/2 < 1 by linarith)
+  rw [ENNReal.ofReal_add (Real.exp_pos _).le (by norm_num)] at h
+  simpa [ENNReal.ofReal_div_of_pos] using h
+
+private theorem solution : type_of% @OMA.S_mo_477574.main := by
+  let U := PMF.uniformOfFintype Bool
+  refine ⟨U.map matching, ⟨matching true, matching false, ?_, ?_, ?_⟩, ?_⟩
+  · intro h
+    have he := congrArg (fun g : SimpleGraph (Fin 4) => g.Adj 0 1) h
+    have h1 : (matching true).Adj 0 1 := rfl
+    have h2 : ¬ (matching false).Adj 0 1 := by change ¬ ((2 : Fin 4) = 1); decide
+    exact h2 (he.mp h1)
+  · apply (PMF.mem_support_map_iff ..).mpr
+    exact ⟨true, PMF.mem_support_uniformOfFintype _, rfl⟩
+  · apply (PMF.mem_support_map_iff ..).mpr
+    exact ⟨false, PMF.mem_support_uniformOfFintype _, rfl⟩
+  · intro v
+    have hm : (U.map matching).map (graphDegree · v) = PMF.pure 1 := by
+      rw [PMF.map_comp]
+      have hc : (fun G => graphDegree G v) ∘ matching = Function.const Bool 1 :=
+        funext (fun b => matching_degree b v)
+      rw [hc, PMF.map_const]
+    exact ⟨hm, by simpa [hm] using poisson_gap⟩
+
+end CellGraphProof
+
+/-! Independent spatial example for the CD30-positive cell graph in the source question.
+Cells are independently uniform on a 100:1 rectangle and adjacent within radius one half
+of the long side. Conditional on a tagged cell, its incident edges are independent.
+Source: https://mathoverflow.net/questions/477574
+Source study, §4.4 and Figure 3: https://doi.org/10.1093/bioinformatics/btv542
+-/
+namespace HodgkinRectangle
+noncomputable section
+open MeasureTheory Set
+
+
+def chord (x z w : ℝ) : ℝ :=
+  let r := Real.sqrt (1/4 - ((w-z)/100)^2)
+  min 1 (x+r) - max 0 (x-r)
+
+def hit (x z : ℝ) : ℝ := ∫ w in (0:ℝ)..1, chord x z w
+
+/-- Conditional expectation of f(s + number of successes) in n independent trials. -/
+def trials (p : ℝ) (f : ℝ → ℝ) : ℕ → ℝ → ℝ
+  | 0, s => f s
+  | n+1, s => (1-p)*trials p f n s + p*trials p f n (s+1)
+
+def degreeAverage (m : ℕ) (f : ℝ → ℝ) : ℝ :=
+  ∫ x in (0:ℝ)..1, ∫ z in (0:ℝ)..1, trials (hit x z) f m 0
+
+
 
 private noncomputable def profile (x : ℝ) := min 1 (x+1/2) - max 0 (x-1/2)
 
@@ -153,7 +233,16 @@ private lemma disk_section {x z y w : ℝ} (hz : z ∈ Icc 0 1) (hy : y ∈ Icc 
   · rintro ⟨⟨_,hl⟩,_,hu⟩
     nlinarith [mul_nonneg (show 0 ≤ r-(y-x) by linarith) (show 0 ≤ r+(y-x) by linarith)]
 
-theorem OMA.solution : type_of% @OMA.S_mo_477574.main := by
+/-- Uniform independent cell positions can give an overdispersed degree. -/
+theorem degree_overdispersion :
+    (∀ x ∈ Set.Icc (0:ℝ) 1, ∀ z ∈ Set.Icc (0:ℝ) 1,
+     ∀ y ∈ Set.Icc (0:ℝ) 1, ∀ w ∈ Set.Icc (0:ℝ) 1,
+       let r := Real.sqrt (1/4 - ((w-z)/100)^2)
+       (y-x)^2 + ((w-z)/100)^2 ≤ 1/4 ↔ max 0 (x-r) ≤ y ∧ y ≤ min 1 (x+r)) ∧
+    ∀ m : ℕ, 100 ≤ m →
+    let mean := degreeAverage m id
+    let variance := degreeAverage m (fun d => d^2) - mean^2
+    mean ≤ 3*(m:ℝ)/4 ∧ mean + (m:ℝ) < variance := by
   refine ⟨fun _ _ _ hz _ hy _ hw => disk_section hz hy hw, ?_⟩
   intro m hm
   let p : ℝ × ℝ → ℝ := fun v => hit v.1 v.2
@@ -201,3 +290,8 @@ theorem OMA.solution : type_of% @OMA.S_mo_477574.main := by
   constructor
   · linarith
   · nlinarith [mul_nonneg hm0 (sub_nonneg.mpr hmR)]
+
+end
+end HodgkinRectangle
+
+theorem OMA.solution : type_of% @OMA.S_mo_477574.main := CellGraphProof.solution
