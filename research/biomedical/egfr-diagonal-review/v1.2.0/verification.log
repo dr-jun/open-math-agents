@@ -1,0 +1,6 @@
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Raf1.unique_minset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Raf1.observed_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+23 additions x 243 output tables. Unique minset for every output: [(0, 0, 0), (0, 0, 1), (2, 0, 2)]
+Unique marked reduced basis: [(2, 0, 2)] ; Raf1=0,1,2 gives {x},{x,z},{z}.
+Four-point and seven-point counterexamples reproduced; 2187 labelings on seven points.
