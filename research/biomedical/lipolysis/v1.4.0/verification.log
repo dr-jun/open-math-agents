@@ -1,0 +1,15 @@
+Registered proof matches official blob and passes repository lint.
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depletion.saturation_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depletion.uniform_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depletion.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depletion.model_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depletion.depletion_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depletion.rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Depletion.physical_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+K=1 L=1 V=1 kappa=32: entry=7.497744, sampled physical error=2.1373970e-04, all-time bound=1.7361111e-02
+K=1 L=1 V=1 kappa=128: entry=10.351804, sampled physical error=1.3354083e-05, all-time bound=1.0850694e-03
+K=1 L=1 V=1 kappa=512: entry=13.197391, sampled physical error=8.3453233e-07, all-time bound=6.7816840e-05
+K=0.5 L=0.8 V=1.5 kappa=32: entry=4.816805, sampled physical error=2.8059573e-04, all-time bound=2.6805556e-02
+K=0.5 L=0.8 V=1.5 kappa=128: entry=6.398483, sampled physical error=1.7127960e-05, all-time bound=1.6753472e-03
+K=0.5 L=0.8 V=1.5 kappa=512: entry=7.915877, sampled physical error=1.0639280e-06, all-time bound=1.0470920e-04
