@@ -1,0 +1,12 @@
+'FastTransfer.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FastTransfer.error_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FastTransfer.track_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Residual coefficients through ε² vanish in the original rational equations.
+K=1 L=1 V=1 s=0.5 ε=0.0625000 |q−q₂|=4.6839e-05 |q−q₃|=2.9963e-06
+K=1 L=1 V=1 s=0.5 ε=0.0312500 |q−q₂|=6.0359e-06 |q−q₃|=1.9349e-07
+K=1 L=1 V=1 s=0.5 ε=0.0156250 |q−q₂|=7.6637e-07 |q−q₃|=1.2298e-08
+K=1 L=1 V=1 s=0.5 ε=0.0078125 |q−q₂|=9.6559e-08 |q−q₃|=7.7516e-10
+K=0.5 L=0.8 V=1.5 s=0.7 ε=0.0625000 |q−q₂|=4.4906e-05 |q−q₃|=2.8496e-06
+K=0.5 L=0.8 V=1.5 s=0.7 ε=0.0312500 |q−q₂|=5.7854e-06 |q−q₃|=1.8408e-07
+K=0.5 L=0.8 V=1.5 s=0.7 ε=0.0156250 |q−q₂|=7.3448e-07 |q−q₃|=1.1702e-08
+K=0.5 L=0.8 V=1.5 s=0.7 ε=0.0078125 |q−q₂|=9.2535e-08 |q−q₃|=7.3770e-10
