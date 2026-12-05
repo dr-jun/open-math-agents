@@ -1,0 +1,7 @@
+import ShootingOrder
+#print axioms TumourInvasion.exponential_envelope
+#print axioms TumourInvasion.all_density_plateau
+#print axioms TumourInvasion.all_wave_speeds
+#print axioms TumourInvasion.all_density_transition
+#print axioms TumourInvasion.strictly_ordered_endpoints
+#print axioms TumourInvasion.exclude_smaller_endpoint
