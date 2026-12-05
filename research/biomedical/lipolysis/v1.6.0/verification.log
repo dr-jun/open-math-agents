@@ -1,0 +1,24 @@
+Registered proof matches official blob and passes repository lint.
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisPhase.source_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisPhase.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisPhase.secant_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisPhase.phase_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisPhase.absolute_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisPhase.concentration_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+K=1 L=1 V=1 k=128: scaled TG=0.758184577, DG=0.483630847, limiting DG=0.485257776, k^2 |q-w/k|=0.20824687, t1-t4=2.36006452, limit=2.33004371, t1-2K log k=0.77142465
+K=1 L=1 V=1 k=512: scaled TG=0.757575053, DG=0.484849894, limiting DG=0.485257776, k^2 |q-w/k|=0.20883562, t1-t4=2.33754490, limit=2.33004371, t1-2K log k=0.84296317
+K=1 L=1 V=1 k=2048: scaled TG=0.757422133, DG=0.485155733, limiting DG=0.485257776, k^2 |q-w/k|=0.20898315, t1-t4=2.33191876, limit=2.33004371, t1-2K log k=0.89426737
+K=1 L=1 V=1 k=8192: scaled TG=0.757383870, DG=0.485232260, limiting DG=0.485257776, k^2 |q-w/k|=0.20902009, t1-t4=2.33051246, limit=2.33004371, t1-2K log k=0.92575526
+K=1 L=1 V=0.5 k=128: scaled TG=0.642165656, DG=0.715668688, limiting DG=0.717383692, k^2 |q-w/k|=0.21952053, t1-t4=2.80479626, limit=2.77258872, t1-2K log k=1.73906195
+K=1 L=1 V=0.5 k=512: scaled TG=0.641522793, DG=0.716954414, limiting DG=0.717383692, k^2 |q-w/k|=0.21979005, t1-t4=2.78063467, limit=2.77258872, t1-2K log k=1.85160930
+K=1 L=1 V=0.5 k=2048: scaled TG=0.641361830, DG=0.717276340, limiting DG=0.717383692, k^2 |q-w/k|=0.21985693, t1-t4=2.77459983, limit=2.77258872, t1-2K log k=1.91966005
+K=1 L=1 V=0.5 k=8192: scaled TG=0.641321574, DG=0.717356852, limiting DG=0.717383692, k^2 |q-w/k|=0.21987366, t1-t4=2.77309148, limit=2.77258872, t1-2K log k=1.95788731
+K=0.4 L=1.6 V=2.3 k=128: scaled TG=0.839111989, DG=0.514841636, limiting DG=0.520328723, k^2 |q-w/k|=0.70234717, t1-t4=0.91964152, limit=0.89008244, t1-2K log k=1.22286595
+K=0.4 L=1.6 V=2.3 k=512: scaled TG=0.837829972, DG=0.518944089, limiting DG=0.520328723, k^2 |q-w/k|=0.70893263, t1-t4=0.89746841, limit=0.89008244, t1-2K log k=1.32976979
+K=0.4 L=1.6 V=2.3 k=2048: scaled TG=0.837505703, DG=0.519981752, limiting DG=0.520328723, k^2 |q-w/k|=0.71059808, t1-t4=0.89192867, limit=0.89008244, t1-2K log k=1.39816437
+K=0.4 L=1.6 V=2.3 k=8192: scaled TG=0.837424397, DG=0.520241930, limiting DG=0.520328723, k^2 |q-w/k|=0.71101563, t1-t4=0.89054398, limit=0.89008244, t1-2K log k=1.43781924
+K=1.8 L=0.6 V=0.3 k=128: scaled TG=0.474600438, DG=0.630479475, limiting DG=0.630842405, k^2 |q-w/k|=0.04645505, t1-t4=5.89371554, limit=5.85849486, t1-2K log k=3.37174979
+K=1.8 L=0.6 V=0.3 k=512: scaled TG=0.474373372, DG=0.630751953, limiting DG=0.630842405, k^2 |q-w/k|=0.04631102, t1-t4=5.86730443, limit=5.85849486, t1-2K log k=3.57999233
+K=1.8 L=0.6 V=0.3 k=2048: scaled TG=0.474316825, DG=0.630819810, limiting DG=0.630842405, k^2 |q-w/k|=0.04627472, t1-t4=5.86069753, limit=5.85849486, t1-2K log k=3.69995165
+K=1.8 L=0.6 V=0.3 k=8192: scaled TG=0.474302702, DG=0.630836757, limiting DG=0.630842405, k^2 |q-w/k|=0.04626561, t1-t4=5.85904554, limit=5.85849486, t1-2K log k=3.76552110
