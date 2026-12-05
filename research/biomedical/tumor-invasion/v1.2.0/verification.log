@@ -1,0 +1,11 @@
+Upstream proof file passes the repository lint.
+'TumourInvasion.matrix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.phase_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.wave_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.minimal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.two_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.speed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.log_squared_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+κ=1024, mathematical lower bound in (1.11585417, 1.11585419)
+κ=16384, mathematical lower bound in (1.38205431, 1.38205434)
+κ=1000000, mathematical lower bound in (1.77445611, 1.77445614)
