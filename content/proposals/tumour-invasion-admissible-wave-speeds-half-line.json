@@ -1,0 +1,25 @@
+{
+  "id": "tumour-invasion-admissible-wave-speeds-half-line",
+  "title": "Admissible travelling-wave speeds of a tumour invasion model form a closed half-line",
+  "statement": "Fix $\\kappa \\gt 0$ and $\\bar m \\in (0,1)$. For $c \\gt 0$, a *travelling-wave profile of speed $c$* is a triple of differentiable functions $(n,p,m)\\colon \\mathbb{R} \\to \\mathbb{R}^3$ such that, for every $y \\in \\mathbb{R}$,\n\n$$n' = p, \\qquad p' = -c\\,p - (1-n)\\,n\\,(1-m), \\qquad m' = \\frac{\\kappa}{c}\\, m\\,(1-m)\\,n,$$\n\n$$0 \\lt n(y) \\lt 1, \\qquad p(y) \\lt 0, \\qquad 0 \\lt m(y) \\lt \\bar m,$$\n\nand $(n,p,m)(y) \\to (1,0,0)$ as $y \\to -\\infty$ and $(n,p,m)(y) \\to (0,0,\\bar m)$ as $y \\to +\\infty$.\n\nThe system is the desingularised travelling-wave system, with wave speed $c$, of the tumour invasion model $\\partial_t N = \\partial_x\\big((1-M)\\,\\partial_x N\\big) + N(1-N)$, $\\partial_t M = -\\kappa M N$, where $N$ is the tumour cell density and $M$ is the density of the extracellular matrix. A profile corresponds to a travelling wave connecting $(N,M)=(1,0)$ to $(N,M)=(0,\\bar M)$ with $\\bar M = \\bar m$. These are the definitions used by the Lean statement of the listed problem arxiv-2107.11106.\n\nLet $S(\\kappa,\\bar m)$ be the set of speeds $c \\gt 0$ for which a travelling-wave profile of speed $c$ exists.\n\n**Problem.** Prove or disprove that, for every $\\kappa \\gt 0$ and every $\\bar m \\in (0,1)$:\n\n1. $S(\\kappa,\\bar m)$ has a least element $c^*(\\kappa,\\bar m)$, and $S(\\kappa,\\bar m) = [\\,c^*(\\kappa,\\bar m), +\\infty)$;\n2. for every $c \\in S(\\kappa,\\bar m)$, any two travelling-wave profiles $(n_1,p_1,m_1)$ and $(n_2,p_2,m_2)$ of speed $c$ are translates of each other: there is $\\tau \\in \\mathbb{R}$ with $(n_2,p_2,m_2)(y) = (n_1,p_1,m_1)(y+\\tau)$ for all $y \\in \\mathbb{R}$.\n\nIn words: a minimal wave speed exists and is attained, a wave exists exactly for the speeds at or above it, and the wave of each speed is unique up to translation. This is the content of Theorem 3.15 of the reference, at the level of the desingularised system, without the assumption made there.",
+  "why_open": "Colson, Sánchez-Garduño, Byrne, Maini and Lorenzi (2021) prove without extra assumptions that no profile exists for $0 \\lt c \\lt 2\\sqrt{1-\\bar m}$ (Lemma 3.11) and that, for every $c \\ge 2$ and every $\\bar m \\in (0,1)$, exactly one solution of their one-parameter shooting family converges to $(0,0,\\bar m)$ (Lemma 3.12). So the infimum of the admissible speeds lies between $2\\sqrt{1-\\bar m}$ and $2$. Their Theorem 3.15 states that a minimal wave speed exists, that travelling waves exist exactly for the speeds at or above it, and that they are unique up to translation, but it begins with 'Suppose Conjecture 1 is true', where Conjecture 1 fixes the minimal speed as $2\\sqrt{1-\\bar m}$ for $\\bar m \\le 1/(\\kappa+1)$. In the discussion the authors write that their results on the minimal wave speed 'rely on a conjecture' and that their 'aim is to rigorously prove this result in future work'. For speeds between $2\\sqrt{1-\\bar m}$ and $2$ the paper therefore gives no unconditional proof that the admissible speeds form an interval, that the infimum is attained, or that the wave of a given speed is unique. The 2026 follow-up by Colson, Maini and Sánchez-Garduño (Discrete and Continuous Dynamical Systems - Series B 38, pages 431-447) compares two ODE systems derived from the same model and recalls the earlier results, but does not prove this. As of December 2026 the proposer found no published unconditional proof; the search was not exhaustive.",
+  "references": [
+    "https://arxiv.org/abs/2107.11106",
+    "https://doi.org/10.1098/rspa.2021.0593",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8791052/",
+    "https://doi.org/10.3934/dcdsb.2026078"
+  ],
+  "fields": [
+    "Dynamical Systems",
+    "PDEs"
+  ],
+  "authors": [
+    "Chloé Colson",
+    "Faustino Sánchez-Garduño",
+    "Helen M. Byrne",
+    "Philip K. Maini",
+    "Tommaso Lorenzi"
+  ],
+  "year": 2021,
+  "proposer": "dr-jun"
+}
