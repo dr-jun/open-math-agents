@@ -1,0 +1,22 @@
+Registered proof matches official blob and passes repository lint.
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisClock.tg_nullcline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisClock.pool_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisClock.pool_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisClock.clock_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisClock.passage_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisClock.unique_passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisClock.fatty_acid_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisClock.depletion_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisClock.log_clock_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipolysisClock.source_depletion_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+K=1, L=1, V=1, k=64, η=0.5: t=2.17815983, prediction=2.38629436, error=-0.20813453, allowed=1.03553391
+K=1, L=1, V=1, k=64, η=0.0625: t=6.65995641, prediction=7.42017744, error=-0.76022103, allowed=7.50000000
+K=1, L=1, V=1, k=256, η=0.5: t=2.26830998, prediction=2.38629436, error=-0.11798438, allowed=0.51776695
+K=1, L=1, V=1, k=256, η=0.015625: t=9.55452713, prediction=10.28651617, error=-0.73198903, allowed=8.75000000
+K=1, L=1, V=1, k=1024, η=0.5: t=2.32316395, prediction=2.38629436, error=-0.06313041, allowed=0.25888348
+K=1, L=1, V=1, k=1024, η=0.00390625: t=12.40051877, prediction=13.08254239, error=-0.68202362, allowed=9.37500000
+K=1, L=1, V=1, k=4096, η=0.5: t=2.35359361, prediction=2.38629436, error=-0.03270075, allowed=0.12944174
+K=1, L=1, V=1, k=4096, η=0.000976562: t=15.21669049, prediction=15.86099049, error=-0.64429999, allowed=9.68750000
+K=0.4, L=1.6, V=2.3, k=512, η=0.1: t=3.43701549, prediction=3.64206807, error=-0.20505258, allowed=1.97084634
+K=1.8, L=0.6, V=0.3, k=512, η=0.25: t=6.48664372, prediction=6.49065970, error=-0.00401598, allowed=2.45997545
