@@ -1,0 +1,6 @@
+'Raf1Response.middle_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Raf1Response.necessary_observations' depends on axioms: [propext]
+'Raf1Response.endpoint_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Raf1(202)=0: 3 full tables on minimal signed support, 1 further measurements sufficient and necessary in the worst case
+Raf1(202)=1: 34 full tables on minimal signed support, 5 further measurements sufficient and necessary in the worst case
+Raf1(202)=2: 1 full tables on minimal signed support, 0 further measurements sufficient and necessary in the worst case
