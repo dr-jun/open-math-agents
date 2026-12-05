@@ -1,0 +1,11 @@
+'LipidBessel.pool_shares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipidBessel.profile_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipidBessel.share_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipidBessel.equal_pools' depends on axioms: [propext, Classical.choice, Quot.sound]
+K=0.6 L=0.5  M*=0.71206367  full model k=512,2048,8192: 0.71016631, 0.71158786, 0.71194463
+K=1.7 L=0.5  M*=0.71206367  full model k=512,2048,8192: 0.71170107, 0.71197297, 0.71204099
+K=0.6 L=1.0  M*=0.35603184  full model k=512,2048,8192: 0.35567574, 0.35594270, 0.35600954
+K=1.7 L=1.0  M*=0.35603184  full model k=512,2048,8192: 0.35606059, 0.35603905, 0.35603364
+K=0.6 L=2.0  M*=0.17801592  full model k=512,2048,8192: 0.17798651, 0.17800857, 0.17801408
+K=1.7 L=2.0  M*=0.17801592  full model k=512,2048,8192: 0.17808287, 0.17803267, 0.17802011
+Bessel root t=2.386736134914,  L*M*=0.356031836107; 15 profile comparisons and 18 full-model crossings.
