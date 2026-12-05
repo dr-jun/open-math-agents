@@ -1,0 +1,8 @@
+Upstream proof file passes the repository lint.
+'TumourInvasion.matrix_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.finite_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.deficit_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+k=16, t=0.029920168, certified wave speed in (1.88024447, 1.88024449)
+k=1024, t=0.002766334, certified wave speed in (1.98893460, 1.98893462)
+k=16384, t=0.000306939, certified wave speed in (1.99877223, 1.99877226)
+k=1000000, t=0.000008603, certified wave speed in (1.99996558, 1.99996560)
