@@ -1,0 +1,27 @@
+Pinned upstream wave construction passed official submission lint.
+All six new Lean modules passed the source scan.
+'DenseMatrix.exposure_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMatrix.ramp_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMatrix.ramp_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMatrix.capacity_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMatrix.capacity_rear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMatrix.wave_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMatrix.minimum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMatrix.eventual_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMatrix.sharp_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMatrix.sharp_density_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMatrix.speed_at_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMatrix.selection_incompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+Implicit ramp derivative and flux residual identities passed.
+k=1/4, x=10: 10/12 <= x*c_min <= 129/100; h/c^2=92/100
+k=1/4, x=100: 100/102 <= x*c_min <= 51/50; h/c^2=98/100
+k=1/4, x=1000: 1000/1002 <= x*c_min <= 101/100; h/c^2=99/100
+k=1/4, x=10000: 10000/10002 <= x*c_min <= 101/100; h/c^2=99/100
+k=1, x=10: 10/12 <= x*c_min <= 11/10; h/c^2=97/100
+k=1, x=100: 100/102 <= x*c_min <= 51/50; h/c^2=98/100
+k=1, x=1000: 1000/1002 <= x*c_min <= 101/100; h/c^2=99/100
+k=1, x=10000: 10000/10002 <= x*c_min <= 101/100; h/c^2=99/100
+k=4, x=10: 10/12 <= x*c_min <= 53/50; h/c^2=98/100
+k=4, x=100: 100/102 <= x*c_min <= 51/50; h/c^2=98/100
+k=4, x=1000: 1000/1002 <= x*c_min <= 101/100; h/c^2=99/100
+k=4, x=10000: 10000/10002 <= x*c_min <= 101/100; h/c^2=99/100
