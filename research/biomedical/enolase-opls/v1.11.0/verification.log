@@ -1,0 +1,5 @@
+'EnolaseLine.interior_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+minus, sign=-1: h*=0.001133933 nm, deltaE=-0.000016502 kJ/mol, bracket slopes=-0.000828,0.000845, curvatures=3.977037,3.977184 kJ/(mol nm^2), max force=4.043755 kJ/(mol nm), bracket energy margin=0.000000497 kJ/mol
+minus, sign=+1: h*=0.006008974 nm, deltaE=-0.001545034 kJ/mol, bracket slopes=-0.004415,0.004442, curvatures=21.060020,21.060166 kJ/(mol nm^2), max force=22.110034 kJ/(mol nm), bracket energy margin=0.000018730 kJ/mol
+plus, sign=-1: h*=0.012138899 nm, deltaE=-0.007767204 kJ/mol, bracket slopes=-0.004670,0.004683, curvatures=2.845996,2.846000 kJ/(mol nm^2), max force=34.502273 kJ/(mol nm), bracket energy margin=0.000020477 kJ/mol
+plus, sign=+1: h*=0.006583497 nm, deltaE=-0.001511180 kJ/mol, bracket slopes=-0.002532,0.002543, curvatures=1.544176,1.544179 kJ/(mol nm^2), max force=19.481823 kJ/(mol nm), bracket energy margin=0.000010954 kJ/mol
