@@ -1,0 +1,3 @@
+243 output tables: 153 unique signed models at the level of minimal inputs, 90 incompatible.
+For the 153, all 27 grid states checked against a monotone extension. All 90 admit a one-label middle-state repair.
+Fixed four labels: 23 candidate additions tested, universal resolving additions 000, 001, 202.
