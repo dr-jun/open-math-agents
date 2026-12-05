@@ -1,0 +1,13 @@
+Upstream proof file passes the repository lint.
+'TumourInvasion.integral_profile_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.phase_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.tan_phase_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.tan_phase_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.band_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.tangent_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.subcritical_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourInvasion.sharp_speed_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+log(k)=8, d=.75: scaled deficit of constructed speed in (.3605, .3606)
+log(k)=50, d=.5: scaled deficit of constructed speed in (1.4402, 1.4403)
+log(k)=3000, d=.25: scaled deficit of constructed speed in (5.0175, 5.0177)
+log(k)=100000, d=.9: scaled deficit of constructed speed in (7.0291, 7.0292)
