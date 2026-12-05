@@ -1,0 +1,6 @@
+'CrossDiffusion.loss_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossDiffusion.loss_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossDiffusion.loss_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossDiffusion.flux_subtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossDiffusion.gradients_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossDiffusion.constant_if_high' depends on axioms: [propext, Classical.choice, Quot.sound]
