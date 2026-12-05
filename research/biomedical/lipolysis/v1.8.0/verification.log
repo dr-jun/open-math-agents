@@ -1,0 +1,15 @@
+'LipidPools.ratio_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipidPools.boundary_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipidPools.single_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipidPools.terminal_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LipidPools.no_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+K=1 L=0.5 V=1 k=0  crossings=1  -log(u)=0.7667052
+K=1 L=0.5 V=1 k=128  crossings=1  -log(u)=5.1969317
+K=0.2 L=1 V=2 k=4  crossings=1  -log(u)=2.4791230
+K=0.5 L=1 V=2.8 k=0.1  crossings=1  -log(u)=4.7090524
+K=0.5 L=1 V=2.8 k=30  crossings=1  -log(u)=9.2895418
+K=0.2 L=2 V=4 k=0.01  crossings=0  -log(u)=none through 48
+K=1 L=1 V=1.5 k=1  crossings=0  -log(u)=none through 48
+K=1 L=1 V=2 k=1  crossings=0  -log(u)=none through 48
+K=0.1 L=20 V=0.8 k=1e-05  crossings=2  -log(u)=1.4488519,14.1034926
+K=0.05 L=100 V=0.31 k=0.2  crossings=0  -log(u)=none through 48
