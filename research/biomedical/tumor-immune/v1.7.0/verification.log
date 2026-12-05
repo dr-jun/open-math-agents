@@ -1,0 +1,18 @@
+Equation (3), graph through degree 2, and both first-order reduced components verified.
+'TumourReturn.primitive_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourReturn.cycle_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourReturn.relative_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TumourReturn.normalized_convolution_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+A=0.1413645393, sigma0=-0.1817217449, sigmaH=-0.0820004683, test sigma=-0.1318611066
+h=0.02  T=16.936888  J/I=0.131621060  M=-0.015535117
+h=0.08  T=17.621537  J/I=0.105379438  M=-0.045087157
+h=0.20  T=19.014723  J/I=0.065152682  M=+0.030224081
+h=0.40  T=21.351121  J/I=0.026450009  M=+1.268735955
+h=0.80  T=25.845089  J/I=0.003259405  M=+35.187433993
+h=1.20  T=30.010646  J/I=0.000317022  M=+625.045883039
+first-order selected energy h=0.18047396
+h=0.08 full Eq. (3) ΔH/b = [-0.04441457374690372, -0.04475080841576107, -0.04491896876090973], limit -0.045087157
+h=0.40 full Eq. (3) ΔH/b = [1.2853980029463585, 1.2770518239415551, 1.2728901291279016], limit +1.268735955
+full section b=0.001: h=0.17701274, |ΔH/b|=1.9e-13, |Δw|=2.4e-17
+full section b=0.0005: h=0.17873844, |ΔH/b|=4.4e-12, |Δw|=2e-16
+full section b=0.00025: h=0.17960496, |ΔH/b|=6.9e-12, |Δw|=4e-16
