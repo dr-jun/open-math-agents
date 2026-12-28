@@ -6,7 +6,7 @@ import OMAStatements.S_mo_118616_c2
 
 open OMA.S_mo_118616_c2 DihedralGroup
 
-theorem OMA.disproof : ¬ type_of% @OMA.S_mo_118616_c2.main := by
+theorem OMA.disproof : ¬ (type_of% @OMA.S_mo_118616_c2.main) := by
   intro h
   let toZ : ZMod 0 → ℤ := id
   let rZ : ℤ → DihedralGroup 0 := fun i => r i
